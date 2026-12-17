@@ -1,11 +1,11 @@
-### Merhaba, ben İrem 👋
+### Hi, I'm İrem 👋
 
-Kırıkkale Üniversitesi'nde bilgisayar mühendisliği okudum, Erasmus ile Portekiz'de Guarda Politeknik Enstitüsü'nde eğitim aldım. Yazılım geliştirme ve yapay zeka ile ilgileniyorum.
+I studied Computer Engineering at Kırıkkale University in Türkiye and spent an Erasmus semester at the Polytechnic Institute of Guarda in Portugal. I'm interested in software development and artificial intelligence.
 
-Şu anda Prag'da Erasmus+ stajı yapıyorum. Gmail, OpenAI ve WordPress API'leriyle pazarlama otomasyonu araçları geliştiriyorum.
+I'm currently an Erasmus+ intern in Prague, building marketing automation tools with the Gmail, OpenAI and WordPress APIs.
 
-**Kullandığım teknolojiler:** Python, Flask, TensorFlow, C#, ASP.NET, Angular, PostgreSQL, SQL Server, Kotlin
+**Technologies:** Python, Flask, TensorFlow, C#, ASP.NET, Angular, PostgreSQL, SQL Server, Kotlin
 
-**Diller:** Türkçe, İngilizce (B2)
+**Languages:** Turkish, English (B2)
 
 [LinkedIn](https://www.linkedin.com/in/irem-nur-kaymaz000)
